@@ -1,0 +1,45 @@
+{
+  "name": "@birdflop/rgbirdflop",
+  "version": "0.3.1",
+  "description": "RGBirdflop library for generating Minecraft text color gradients.",
+  "repository": {
+    "url": "https://github.com/birdflop/web"
+  },
+  "main": "./lib/index.js",
+  "types": "./lib-types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./lib/index.js",
+      "require": "./lib/index.js",
+      "types": "./lib-types/index.d.ts"
+    },
+    "./components/*": {
+      "import": "./lib/components/*",
+      "require": "./lib/components/*",
+      "types": "./lib-types/components/*"
+    }
+  },
+  "files": [
+    "lib",
+    "lib-types"
+  ],
+  "engines": {
+    "node": ">=24.13.0"
+  },
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "vp lint",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "typescript": "5.5.4"
+  }
+}
